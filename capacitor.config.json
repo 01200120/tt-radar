@@ -1,0 +1,15 @@
+{
+  "appId": "com.tt.rainradar2",
+  "appName": "雨雲レーダーtt",
+  "webDir": "public",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": true
+    },
+    "Keyboard": {
+      "resize": "none",
+      "scrollAssist": false
+    }
+  }
+}

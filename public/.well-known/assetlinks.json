@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.tt.rainradar2",
+    "sha256_cert_fingerprints": [
+      "FD:C2:D9:89:FB:F7:9F:6C:AE:19:F3:62:9D:67:FD:93:BA:E0:73:7E:3D:2A:71:78:2D:D0:F6:7B:FB:1C:2D:DA"
+    ]
+  }
+}]
