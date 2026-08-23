@@ -1,6 +1,6 @@
 {
   "appId": "com.tt.rainradar2",
-  "appName": "雨雲レーダーtt",
+  "appName": "1秒天気",
   "webDir": "public",
   "plugins": {
     "SplashScreen": {
@@ -10,6 +10,9 @@
     "Keyboard": {
       "resize": "none",
       "scrollAssist": false
+    },
+    "AdMob": {
+      "appId": "ca-app-pub-1962301057611382~5256947712"
     }
   }
 }

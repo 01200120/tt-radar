@@ -1,6 +1,6 @@
 {
-  "name": "雨雲レーダーtt",
-  "short_name": "レーダーtt",
+  "name": "1秒天気",
+  "short_name": "1秒天気",
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#ffffff",
