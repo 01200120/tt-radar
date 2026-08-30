@@ -470,8 +470,14 @@
                 }, err => {
                     if (err.message && err.message.includes("permissions policy")) {
                         showMessage("プレビューでは制限されています");
+                    } else if (err.code === 1) {
+                        showMessage("位置情報の使用が許可されていません");
+                    } else if (err.code === 2) {
+                        showMessage("現在地を取得できません（電波状況など）");
+                    } else if (err.code === 3) {
+                        showMessage("現在地の取得がタイムアウトしました");
                     } else {
-                        showMessage("現在地が取得できません");
+                        showMessage("現在地が取得できません（code:" + err.code + "）");
                     }
                     updateAllData();
                 });
@@ -495,6 +501,11 @@
                 marker.setLatLng([userLat, userLng]);
                 updateAllData();
             }, err => {
+                let msg = "現在地を取得できませんでした（原因不明 code:" + err.code + "）";
+                if (err.code === 1) msg = "位置情報の使用が許可されていません（起動時）";
+                else if (err.code === 2) msg = "現在地を取得できません（電波状況など・起動時）";
+                else if (err.code === 3) msg = "現在地の取得がタイムアウトしました（起動時）";
+                showMessage(msg);
                 updateAllData();
             }, {
                 timeout: 15000
